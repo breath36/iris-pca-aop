@@ -5,9 +5,7 @@ Bu proje, Iris veri setine **Temel Bileşenler Analizi (PCA)** uygular ve işlem
 ve performans metrikleri açısından izler.
 
 ## Grup Üyeleri
-- Ad Soyad - Öğrenci No
-- Ad Soyad - Öğrenci No
-- Ad Soyad - Öğrenci No
+- Ahmetcan Yürük 1250505044
 
 ## Gereksinimler
 - JDK 17+
